@@ -1,18 +1,4 @@
----
 
-### **How to Use This:**
-
-1. **For GitHub**:
-   - Copy the entire block below into your `README.md` file.
-   - Replace placeholder screenshots with actual images (host them in `/assets` and update links).
-   - Update the `.env` setup instructions if you change the API key handling.
-
-2. **For LinkedIn**:
-   - Copy the **"LinkedIn Post" section** (below the `---` divider).
-   - Add **screenshots/GIFs** of your app for higher engagement.
-   - Tag relevant communities (e.g., #FlutterDev, #AI, #ProductivityHacks).
-
----
 
 # AI-Powered Task Scheduler 🚀
 
@@ -83,4 +69,5 @@ AI-Powered Task Scheduler automates this entire process by:
 ## 📱 Technical Implementation
 
 ### Project Structure
+
 
