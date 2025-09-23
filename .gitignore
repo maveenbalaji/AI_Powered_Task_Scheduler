@@ -1,0 +1,13 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.packages
+pubspec.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+flutter.pid
+
+# Secrets
+.env
