@@ -66,8 +66,116 @@ AI-Powered Task Scheduler automates this entire process by:
 
 ---
 
+## 🎥 Demo / How It Works
+
+Watch this video walkthrough demonstrating how the AI-Powered Task Scheduler works, from creating your learning roadmap to tracking productivity and managing tasks:
+
+[▶️ Watch Demo Video](https://drive.google.com/file/d/1-inR2NgbyeKuMe5uWY_1jI5GFqnDPlTf/view?usp=drive_link)
+
+---
+
 ## 📱 Technical Implementation
 
 ### Project Structure
 
+lib/
+├── services/
+│ ├── groq_api_service.dart # AI integration
+│ └── hive_service.dart # Local storage
+├── models/ # Data models
+├── screens/ # UI pages
+├── widgets/ # Reusable components
+└── main.dart # App entry
+
+---
+
+
+### Key Dependencies
+
+dependencies:
+flutter: ^3.19.0
+groq: ^0.1.0
+hive: ^2.2.3
+flutter_local_notifications: ^16.1.0
+syncfusion_flutter_charts: ^24.1.0
+table_calendar: ^3.0.9
+provider: ^6.1.1
+
+---
+
+
+### 🛠 Setup Instructions
+1. **Clone the repository**
+    ```
+    git clone https://github.com/maveenbalaji/AI_Powered_Task_Scheduler.git
+    cd AI_Powered_Task_Scheduler
+    ```
+2. **Install dependencies**
+    ```
+    flutter pub get
+    ```
+3. **Configure API Key**
+    - Create `.env` file:
+      ```
+      GROQ_API_KEY=your_api_key_here
+      ```
+    - Get key from [Groq Console](https://console.groq.com/keys)
+
+4. **Run the app**
+    ```
+    flutter run --dart-define-from-file=.env
+    ```
+
+---
+
+## 📊 Productivity Metrics
+
+| Metric            | Calculation         | Purpose                   |
+|-------------------|--------------------|---------------------------|
+| Time Spent        | Session duration   | Identifies focus patterns |
+| Completion Rate   | Tasks completed    | Measures consistency      |
+| Learning Efficiency | Time vs progress | Optimizes study methods   |
+| Category Balance  | Time per type      | Ensures balanced schedule |
+
+---
+
+## 🚀 Roadmap
+
+| Version | Feature             | Status           |
+|---------|---------------------|------------------|
+| v1.1    | Cloud Sync          | In Development   |
+| v1.2    | Voice Commands      | Planned          |
+| v1.3    | Team Collaboration  | Research         |
+| v1.4    | Dark Mode           | Design Ready     |
+
+---
+
+## 📧 Contact
+
+- Email: [maveenbalajichintakrindi4709@gmail.com](mailto:maveenbalajichintakrindi4709@gmail.com)
+- GitHub: [@maveenbalaji](https://github.com/maveenbalaji)
+- LinkedIn: [Maveen Balaji](https://www.linkedin.com/in/maveen-balaji/)
+
+---
+
+## 🎯 Why This Stands Out
+
+- First AI-powered learning scheduler with automated resource curation  
+- Hybrid approach combining AI with manual control  
+- Data-driven insights that improve learning efficiency  
+- Open-source with clear contribution paths  
+- Built by a developer who faced these exact problems  
+
+---
+
+### Key improvements in this version:
+1. More concise while keeping all essential information  
+2. Better visual hierarchy with clear section breaks  
+3. Optimized tables for better readability  
+4. Simplified technical details while maintaining completeness  
+5. Stronger call-to-action sections  
+6. Consistent formatting throughout  
+7. LinkedIn post is now more engaging and benefit-focused  
+
+---
 
