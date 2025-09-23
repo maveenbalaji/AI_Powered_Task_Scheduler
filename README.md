@@ -96,21 +96,17 @@ lib/
 
 ---
 
-
 ### Key Dependencies
-
+```yaml
 dependencies:
-flutter: ^3.19.0
-groq: ^0.1.0
-hive: ^2.2.3
-flutter_local_notifications: ^16.1.0
-syncfusion_flutter_charts: ^24.1.0
-table_calendar: ^3.0.9
-provider: ^6.1.1
-
----
-
-
+  flutter: ^3.19.0
+  groq: ^0.1.0
+  hive: ^2.2.3
+  flutter_local_notifications: ^16.1.0
+  syncfusion_flutter_charts: ^24.1.0
+  table_calendar: ^3.0.9
+  provider: ^6.1.1
+```
 ### 🛠 Setup Instructions
 1. **Clone the repository**
     ```
@@ -185,5 +181,6 @@ provider: ^6.1.1
 7. LinkedIn post is now more engaging and benefit-focused  
 
 ---
+
 
 
