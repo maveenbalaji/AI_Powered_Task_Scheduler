@@ -1,4 +1,4 @@
-
+  
 
 # AI-Powered Task Scheduler 🚀
 
@@ -82,19 +82,6 @@ Watch this video walkthrough demonstrating how the AI-Powered Task Scheduler wor
 ---
 
 ## 📱 Technical Implementation
-
-### Project Structure
-
-lib/
-├── services/
-│ ├── groq_api_service.dart # AI integration
-│ └── hive_service.dart # Local storage
-├── models/ # Data models
-├── screens/ # UI pages
-├── widgets/ # Reusable components
-└── main.dart # App entry
-
----
 
 ### Key Dependencies
 ```yaml
@@ -181,6 +168,7 @@ dependencies:
 7. LinkedIn post is now more engaging and benefit-focused  
 
 ---
+
 
 
 
