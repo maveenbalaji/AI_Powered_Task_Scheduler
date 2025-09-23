@@ -151,23 +151,16 @@ dependencies:
 ## 🎯 Why This Stands Out
 
 - First AI-powered learning scheduler with automated resource curation  
-- Hybrid approach combining AI with manual control  
+- Hybrid approach combining AI with manual control
+- Supports goal-based learning – focuses on outcomes, ensuring users complete topics efficiently.
+- Resource integration across multiple platforms – consolidates tutorials, videos, and reading materials in one place.
 - Data-driven insights that improve learning efficiency  
 - Open-source with clear contribution paths  
-- Built by a developer who faced these exact problems  
+- Built by a developer who faced these exact problems
+- Supports goal-based learning – focuses on outcomes, ensuring users complete topics efficiently.
 
 ---
 
-### Key improvements in this version:
-1. More concise while keeping all essential information  
-2. Better visual hierarchy with clear section breaks  
-3. Optimized tables for better readability  
-4. Simplified technical details while maintaining completeness  
-5. Stronger call-to-action sections  
-6. Consistent formatting throughout  
-7. LinkedIn post is now more engaging and benefit-focused  
-
----
 
 
 
